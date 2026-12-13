@@ -1,21 +1,10 @@
 {
   "barbearia": "JJ BARBEARIA MS",
-  "atualizado_em": "2026-12-12T20:08:48.479485-04:00",
+  "atualizado_em": "2026-12-12T20:23:45.945060-04:00",
   "janela": {
-    "de": "2026-12-12",
-    "ate": "2027-03-12"
+    "de": "2026-12-13",
+    "ate": "2027-03-13"
   },
   "observacao": "Somente horarios CONFIRMADOS por Jean na Agenda da Barbearia entram aqui. Pedidos so enviados pelo WhatsApp, sem confirmacao, NAO bloqueiam.",
-  "bloqueados": [
-    {
-      "data": "2026-12-12",
-      "hora": "08:00",
-      "duracao_min": 30
-    },
-    {
-      "data": "2026-12-12",
-      "hora": "08:30",
-      "duracao_min": 60
-    }
-  ]
+  "bloqueados": []
 }
